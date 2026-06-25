@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dataset1 U-Lite 推理结果</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; padding: 20px; }
+    h1 { text-align: center; margin-bottom: 20px; color: #333; }
+    .summary { text-align: center; margin-bottom: 30px; color: #666; font-size: 14px; }
+    .grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .card {
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+        overflow: hidden;
+        width: 800px;
+    }
+    .card img { width: 100%; display: block; }
+    .card-body { padding: 12px 16px; }
+    .card-body h3 { font-size: 14px; color: #333; margin-bottom: 6px; }
+    .card-body .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 4px;
+        font-size: 11px;
+        color: #fff;
+    }
+    .badge-green { background: #4caf50; }
+    .badge-gray { background: #9e9e9e; }
+    .legend { text-align: center; margin-bottom: 20px; font-size: 13px; color: #555; }
+    .legend span { display: inline-block; margin: 0 12px; }
+    .legend .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<h1>U-Lite 膜胱分割 - dataset1 测试集推理结果</h1>
+<div class="legend">
+    <span><span class="dot" style="background:#4caf50;"></span>预测轮廓 (绿色)</span>
+    <span><span class="dot" style="background:#2196f3;"></span>真值轮廓 (蓝色)</span>
+</div>
+<div class="summary">
+    <p>共 10 张测试图像，10 张含真值标注</p>
+</div>
+<div class="grid">
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0003_jpg.rf.366e1f37cac3b481ac5f7293f174b6cd_result.jpg" alt="Apache_C62_Bladder_mp4-0003_jpg.rf.366e1f37cac3b481ac5f7293f174b6cd.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0003_jpg.rf.366e1f37cac3b481ac5f7293f174b6cd.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0015_jpg.rf.c11ac46c6636ce7590c723a893b4843b_result.jpg" alt="Apache_C62_Bladder_mp4-0015_jpg.rf.c11ac46c6636ce7590c723a893b4843b.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0015_jpg.rf.c11ac46c6636ce7590c723a893b4843b.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0024_jpg.rf.c47907d21143d4d8fd5fa7c9cf9dee3d_result.jpg" alt="Apache_C62_Bladder_mp4-0024_jpg.rf.c47907d21143d4d8fd5fa7c9cf9dee3d.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0024_jpg.rf.c47907d21143d4d8fd5fa7c9cf9dee3d.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0053_jpg.rf.d45029e8a9ff519d48e2a758b5d0742e_result.jpg" alt="Apache_C62_Bladder_mp4-0053_jpg.rf.d45029e8a9ff519d48e2a758b5d0742e.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0053_jpg.rf.d45029e8a9ff519d48e2a758b5d0742e.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0073_jpg.rf.0f15bad8f0ec4a42781d930ef44d9a52_result.jpg" alt="Apache_C62_Bladder_mp4-0073_jpg.rf.0f15bad8f0ec4a42781d930ef44d9a52.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0073_jpg.rf.0f15bad8f0ec4a42781d930ef44d9a52.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0087_jpg.rf.2da6571f5ca893b196f282028ad1cb92_result.jpg" alt="Apache_C62_Bladder_mp4-0087_jpg.rf.2da6571f5ca893b196f282028ad1cb92.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0087_jpg.rf.2da6571f5ca893b196f282028ad1cb92.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0089_jpg.rf.f324354463a1342c77da1ede41015437_result.jpg" alt="Apache_C62_Bladder_mp4-0089_jpg.rf.f324354463a1342c77da1ede41015437.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0089_jpg.rf.f324354463a1342c77da1ede41015437.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0093_jpg.rf.c19a8f378f8efd48004bff00b480b1ca_result.jpg" alt="Apache_C62_Bladder_mp4-0093_jpg.rf.c19a8f378f8efd48004bff00b480b1ca.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0093_jpg.rf.c19a8f378f8efd48004bff00b480b1ca.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Apache_C62_Bladder_mp4-0096_jpg.rf.3f92f706a4d215c895e9eb0a52ca9a71_result.jpg" alt="Apache_C62_Bladder_mp4-0096_jpg.rf.3f92f706a4d215c895e9eb0a52ca9a71.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Apache_C62_Bladder_mp4-0096_jpg.rf.3f92f706a4d215c895e9eb0a52ca9a71.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+    <div class="card">
+        <img src="Bladder_Trans_Female_Video_mp4-0001_jpg.rf.89348f1b23651bc2bf18aa35c64e8c96_result.jpg" alt="Bladder_Trans_Female_Video_mp4-0001_jpg.rf.89348f1b23651bc2bf18aa35c64e8c96.jpg" loading="lazy">
+        <div class="card-body">
+            <h3>Bladder_Trans_Female_Video_mp4-0001_jpg.rf.89348f1b23651bc2bf18aa35c64e8c96.jpg</h3>
+            <span class="badge badge-green">有真值</span>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['4']
+
+roboflow:
+  workspace: daniel-ygqvp
+  project: bladder-of3i9
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/daniel-ygqvp/bladder-of3i9/dataset/2

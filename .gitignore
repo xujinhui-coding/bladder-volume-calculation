@@ -1,0 +1,20 @@
+# 图像文件
+*.jpg
+*.png
+*.bmp
+*.tiff
+*.jpeg
+
+# 图片结果目录
+vis_results*/
+snake_results/
+ulite_snake_results/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 其他
+.DS_Store
+thumbs.db
